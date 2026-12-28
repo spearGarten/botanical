@@ -4,7 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SpearGarten</title>
+    <script>
+        if (sessionStorage.getItem('visitedGarden')) {
+            document.documentElement.classList.add('skip-splash');
+        } else {
+            sessionStorage.setItem('visitedGarden', 'true');
+        }
+    </script>
     <style>
+        .skip-splash .splash-screen {
+            display: none;
+        }
         /* --- SPLASH SCREEN (CURTAIN LIFT) --- */
         .splash-screen {
             position: fixed;
