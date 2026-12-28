@@ -178,7 +178,7 @@
         }
 
         article {
-            margin-bottom: 40px;
+            margin-bottom: 32px;
             background: #fff;
             padding: 25px;
             border-radius: 8px;
@@ -187,13 +187,26 @@
 
         h2 {
             color: #1b3b2b;
+            margin-top: 0;
+            margin-bottom: 6px;
+        }
+
+        h2 a {
+            text-decoration: none;
         }
 
         .date {
             color: #888;
-            font-size: 0.9em;
+            font-size: 0.85em;
             text-transform: uppercase;
             letter-spacing: 1px;
+            margin-top: 0;
+        }
+
+        .read-more {
+            display: inline-block;
+            margin-top: 6px;
+            font-weight: 600;
         }
 
         a {
@@ -206,6 +219,24 @@
         a:hover {
             color: #e03a7a;
         }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+        }
     </style>
 </head>
 <body>
@@ -213,7 +244,6 @@
         <div class="splash-glow"></div>
 
         <svg class="bloom-svg" viewBox="0 0 100 100" aria-hidden="true">
-            <!-- Outer pointed petals -->
             <g class="outer-ring" fill="#e03a7a">
                 <path d="M50 50 C43 32, 46 16, 50 4 C54 16, 57 32, 50 50 Z" />
                 <path d="M50 50 C43 32, 46 16, 50 4 C54 16, 57 32, 50 50 Z" transform="rotate(45 50 50)" />
@@ -225,7 +255,6 @@
                 <path d="M50 50 C43 32, 46 16, 50 4 C54 16, 57 32, 50 50 Z" transform="rotate(315 50 50)" />
             </g>
 
-            <!-- Inner lighter pink petals offset between the outer ones -->
             <g class="inner-ring" fill="#ff7eb3">
                 <path d="M50 50 C45 37, 47 26, 50 18 C53 26, 55 37, 50 50 Z" transform="rotate(22.5 50 50)" />
                 <path d="M50 50 C45 37, 47 26, 50 18 C53 26, 55 37, 50 50 Z" transform="rotate(67.5 50 50)" />
@@ -237,7 +266,6 @@
                 <path d="M50 50 C45 37, 47 26, 50 18 C53 26, 55 37, 50 50 Z" transform="rotate(337.5 50 50)" />
             </g>
 
-            <!-- Bright center stamen -->
             <circle class="bloom-core" cx="50" cy="50" r="6" fill="#ffffff" />
         </svg>
 
@@ -253,11 +281,26 @@
 
     <main>
         <article>
+            <h2><a href="lie-harder-or-grindmaxx.html">Lie Harder or GrindMaxx</a></h2>
+            <p class="date">December 27, 2026</p>
+            <p><em>The Prophetic Perfect Lie.</em> Nonsense babble, or an unpatched exploit?</p>
+            <a class="read-more" href="lie-harder-or-grindmaxx.html">Read article &rarr;</a>
+        </article>
+
+        <article>
             <h2>Welcome to the SpearGarten</h2>
             <p class="date">July 12, 2026</p>
             <p>This is the first entry in the SpearGarten. The site is currently a minimal viable product, designed purely to get thoughts out of the head and onto the web.</p>
             <p>Stay tuned for more articles. I'll be updating this space regularly.</p>
         </article>
     </main>
+
+    <footer>
+        <span>&copy; SpearGarten</span>
+        <div class="footer-links">
+            <a href="https://speargarten.substack.com" target="_blank" rel="noopener">Substack</a>
+            <a href="mailto:hello@speargarten.com">hello@speargarten.com</a>
+        </div>
+    </footer>
 </body>
 </html>
